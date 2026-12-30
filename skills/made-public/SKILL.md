@@ -1,6 +1,6 @@
 ---
 name: made-public
-description: "Turn a body of finished work (skills, case studies, posts, carousels) into something public, safe to share and easy to find, then keep it current as new work ships. Use to publish a portfolio, a skills library or a series, or to add one new piece to one."
+description: "Turn finished work (skills, case studies, posts, carousels) into something public, safe to share and easy to find on any home: portfolio, personal site, team hub or GitHub. Keep it current."
 ---
 
 # Made public
@@ -11,7 +11,7 @@ Two modes:
 - **Launch:** publish a body of work for the first time.
 - **Update:** add one new piece without rebuilding anything.
 
-In update mode, run steps 1, 2 and 4 for the new piece only, then add one folder and one page.
+In update mode, run steps 1, 2 and 4 for the new piece only, then add it to the package and the home.
 
 ## 1. Inventory
 
@@ -33,7 +33,9 @@ Nothing goes out until every piece passes. Report what each check caught, piece 
 - **Contact details.** Only what the person chooses to share. Never add an email address or phone number the person didn't ask to publish.
 - **Statistics.** Every number keeps its date and source.
 
-## 3. Package the skills (or other reusable work)
+## 3. Package the work
+
+For case studies, portfolio pieces or visual work, each piece gets a short write-up (what it is, the problem, what the person did and the result) plus its images or files, sized and named for the home it's going to.
 
 For a skills library, one folder per skill: its SKILL.md and any files it uses. A main README lists every skill in a table: name, what it does in one line, where it came from (week, project or case), and a link to where it was shown. Add:
 - **Where it works:** for example, "Built and tested in Claude. The SKILL.md format is an open standard that also works in ChatGPT and Codex; steps that name a specific tool or feature may need a stand-in."
@@ -43,16 +45,20 @@ For a skills library, one folder per skill: its SKILL.md and any files it uses. 
 
 ## 4. Give it one home
 
-Pick one place the work lives, and point everything else at it.
-- **A repository** (such as GitHub) holds the skills and files. Its README is its front page, so write it for a person, not a developer.
-- **A page on the person's own site** tells the story in plain words and links the repository and the posts. It is the page most likely to be found and quoted later.
+Pick one main home based on what the work is and who it's for, and point everything else at it. Ask which tools the person already uses and work with those before suggesting new ones.
+- **A portfolio site** (such as Squarespace, Webflow, Behance, Adobe Portfolio or Notion) for case studies and visual work: one page per piece, built from the write-ups in step 3.
+- **A page on the person's own site** tells the story in plain words and links to everything else. It is the page most likely to be found and quoted later.
+- **A team hub or brand portal** (such as an intranet, Notion, Confluence, SharePoint or a brand portal) for templates, guidelines and skills a team will use. Organize it by the job people come to do, and give each page an owner and a last-updated date.
+- **A repository** (such as GitHub) for skills, code and files people will download. Its README is its front page, so write it for a person, not a developer.
 - **Social posts** carry the story in the feed and link the home in the post or the first comment.
+
+If a connector for the home is available, draft there. Otherwise, hand over the copy and files ready to paste or upload.
 
 Write the home page answer-first, so a person or an AI answer engine can quote it: one opening sentence that says who did what (for example, "[Name] built 12 Claude skills for brand, content, creative and communications teams"), then the list, then the proof. Use the person's name consistently, add any other name they're known by, and add one or two details that set them apart from people with the same name (their field, city or best-known work).
 
 ## 5. Update mode
 
-New piece: inventory it, run the public check on it alone, add its folder and its row in the README, add it to the home page, and post about it if it's worth a post. Don't rebuild what's already live.
+New piece: inventory it, run the public check on it alone, add it to the package (for a repository, its folder and its README row), add it to the home, and post about it if it's worth a post. Don't rebuild what's already live.
 
 ## 6. Track the wins
 
@@ -60,7 +66,7 @@ Keep a short running log of what was published (date and link) and the signals t
 
 ## Output
 
-The inventory with status, the public check results (caught, changed, left out), the package (folders, README, license, examples), the home page copy, and the tracking log. Show what Claude drafted and what the person decided.
+The inventory with status, the public check results (caught, changed, left out), the package (write-ups or folders, README, license, examples, whatever fits the home), the home page copy, and the tracking log. Show what Claude drafted and what the person decided.
 
 ## Rules
 
