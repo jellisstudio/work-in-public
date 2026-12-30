@@ -43,7 +43,7 @@ A note on Weeks 2 and 11: both start from work Jess made earlier for other organ
 
 ## How it was made
 
-Claude drafted, built and checked; Jess made the calls on the idea, the voice, the taste and what shipped. Every post in the series shows what Claude drafted and what I decided.
+Jess led every week: she chose the problem, set the test, directed the work and made the calls on the idea, the voice, the taste and what shipped. Claude was the thought partner, helping shape each skill, run the tests and draft the pieces she then edited. Each post in the series shows who did what.
 
 ## About Jess
 
