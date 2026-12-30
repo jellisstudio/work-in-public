@@ -25,7 +25,7 @@ Follow the series on LinkedIn: [linkedin.com/in/jellisstudio](https://www.linked
 | 11 | From script to motion | [/story-in-motion](skills/story-in-motion/SKILL.md) | Turns a video, transcript or key phrases into a story arc, script, medium test, shot list and timing draft. | [Post](https://lnkd.in/p/gJUBdHkp) |
 | 12 | Made Public | [/made-public](skills/made-public/SKILL.md) | Turns finished work into something public, safe to share and easy to find, then keeps it current. | Posting January 2027 |
 
-Color code from the series: brand (Weeks 1, 8, 9), content (3, 6, 10), creative (2, 7, 11), comms and events (4, 5). Week 12 covers all four.
+By discipline: brand (Weeks 1, 8, 9), content (3, 6, 10), creative (2, 7, 11), comms and events (4, 5). Week 12 covers all four.
 
 ## How to use a skill
 
