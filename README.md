@@ -47,7 +47,7 @@ Jess led every week: she chose the problem, set the test, directed the work and 
 
 ## About Jess
 
-Jess Ellis is a brand, content, creative and communications leader in Austin, Texas, and she's looking for her next senior role leading a brand or creative team. Connect on [LinkedIn](https://www.linkedin.com/in/jellisstudio) or see more at [jellisstudio.com](https://www.jellisstudio.com/).
+Jess Ellis is a brand, content, creative and communications leader in Austin, Texas, and she's looking for her next senior role leading a brand, creative, content or communications team. Connect on [LinkedIn](https://www.linkedin.com/in/jellisstudio) or see more at [jellisstudio.com](https://www.jellisstudio.com/).
 
 ## License
 
